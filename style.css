@@ -1,0 +1,789 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+:root{
+    --gold:#c9a24d;
+    --paper:#eadcc0;
+    --dark:#17130e;
+    --glass:rgba(255,255,255,.08);
+}
+
+
+body{
+
+    background:#16120e;
+    color:#fff;
+    font-family:'Cairo',sans-serif;
+    overflow-x:hidden;
+
+}
+
+
+/* Vintage Background */
+
+body::before{
+
+    content:"";
+    position:fixed;
+    inset:0;
+
+    background:
+    linear-gradient(
+        rgba(10,8,5,.75),
+        rgba(10,8,5,.75)
+    ),
+    url("https://images.unsplash.com/photo-1519741497674-611481863552");
+
+    background-size:cover;
+    background-position:center;
+
+    z-index:-2;
+
+}
+
+
+
+/* Film Grain */
+
+.grain{
+
+    position:fixed;
+    inset:0;
+
+    background-image:url("https://www.transparenttextures.com/patterns/noise.png");
+
+    opacity:.15;
+
+    pointer-events:none;
+
+    z-index:20;
+
+}
+
+
+
+
+/* Opening Envelope */
+
+
+.opening{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#100d09;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:100;
+
+
+}
+
+
+
+.envelope{
+
+    width:330px;
+
+    height:220px;
+
+    background:#d8c29a;
+
+    position:relative;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 0 60px rgba(201,162,77,.4);
+
+    border-radius:8px;
+
+    overflow:hidden;
+
+}
+
+
+
+.flap{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:#c7aa70;
+
+    clip-path:polygon(0 0,100% 0,50% 55%);
+
+}
+
+
+
+.letter{
+
+    position:absolute;
+
+    background:#f7efd9;
+
+    color:#222;
+
+    width:80%;
+
+    padding:35px 10px;
+
+    left:10%;
+
+    top:35px;
+
+    text-align:center;
+
+    border-radius:5px;
+
+}
+
+
+
+.letter h2{
+
+    font-family:'Amiri';
+
+    font-size:35px;
+
+}
+
+
+
+.letter p{
+
+    margin-top:15px;
+
+}
+
+
+
+
+
+
+.page{
+
+    max-width:1100px;
+
+    margin:auto;
+
+}
+
+
+
+
+/* Hero */
+
+
+.hero{
+
+    text-align:center;
+
+    padding:100px 20px 50px;
+
+}
+
+
+
+.hero h3{
+
+    font-family:'Amiri';
+
+    font-size:40px;
+
+    color:var(--gold);
+
+}
+
+
+
+.hero h1{
+
+    font-family:'Amiri';
+
+    font-size:90px;
+
+    margin:30px 0;
+
+}
+
+
+
+.hero h1 span{
+
+    color:var(--gold);
+
+}
+
+
+
+.hero p{
+
+    font-size:22px;
+
+    line-height:2;
+
+}
+
+
+
+.hero strong{
+
+    color:var(--gold);
+
+}
+
+
+
+
+
+
+
+/* Cards */
+
+
+.details{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+    padding:40px 20px;
+
+}
+
+
+
+.card{
+
+    width:250px;
+
+    padding:35px 20px;
+
+    background:var(--glass);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    text-align:center;
+
+    transition:.5s;
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:var(--gold);
+
+}
+
+
+
+.card span{
+
+    font-size:35px;
+
+}
+
+
+
+.card h3{
+
+    margin:15px;
+
+    color:var(--gold);
+
+}
+
+
+
+
+
+
+
+
+/* Countdown */
+
+
+.count{
+
+    text-align:center;
+
+    padding:80px 20px;
+
+}
+
+
+
+.count h2{
+
+    font-family:'Amiri';
+
+    font-size:45px;
+
+}
+
+
+
+.timer{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:40px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.timer div{
+
+    width:120px;
+
+    padding:25px;
+
+    background:var(--glass);
+
+    border-radius:20px;
+
+    border:1px solid #ffffff22;
+
+}
+
+
+
+.timer b{
+
+    display:block;
+
+    font-size:45px;
+
+    color:var(--gold);
+
+}
+
+
+
+
+
+
+
+/* Image */
+
+
+.couple{
+
+    text-align:center;
+
+    padding:70px 20px;
+
+}
+
+
+
+.frame{
+
+    display:inline-block;
+
+    padding:15px;
+
+    border:3px solid var(--gold);
+
+    border-radius:30px;
+
+    box-shadow:0 0 50px #000;
+
+}
+
+
+
+.frame img{
+
+    width:500px;
+
+    max-width:100%;
+
+    border-radius:20px;
+
+}
+
+
+
+
+
+
+
+/* Verse */
+
+
+.verse{
+
+    text-align:center;
+
+    padding:80px 20px;
+
+}
+
+
+
+.ornament{
+
+    color:var(--gold);
+
+    font-size:50px;
+
+}
+
+
+
+.verse h2{
+
+    font-family:'Amiri';
+
+    font-size:50px;
+
+}
+
+
+
+.verse p{
+
+    font-family:'Amiri';
+
+    font-size:32px;
+
+    line-height:2;
+
+    margin:30px auto;
+
+}
+
+
+
+
+
+
+
+
+.map{
+
+    text-align:center;
+
+    padding:50px;
+
+}
+
+
+
+.map a{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    padding:15px 35px;
+
+    background:var(--gold);
+
+    color:#111;
+
+    text-decoration:none;
+
+    border-radius:30px;
+
+}
+
+
+
+
+
+
+
+footer{
+
+    text-align:center;
+
+    padding:60px 20px;
+
+    font-size:25px;
+
+    font-family:'Amiri';
+
+    color:var(--gold);
+
+}
+
+
+
+
+
+
+/* Music Button */
+
+
+.music-btn{
+
+    position:fixed;
+
+    bottom:25px;
+
+    left:25px;
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:var(--gold);
+
+    cursor:pointer;
+
+    font-size:25px;
+
+}
+
+
+
+
+
+
+/* Reveal Animation */
+
+
+.reveal{
+
+    animation:fade 1.5s ease;
+
+}
+
+
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:none;
+
+}
+
+}
+
+
+
+
+
+@media(max-width:600px){
+
+
+.hero h1{
+
+font-size:55px;
+
+}
+
+
+
+.hero h3{
+
+font-size:28px;
+
+}
+
+
+
+.verse p{
+
+font-size:22px;
+
+}
+
+
+
+.card{
+
+width:90%;
+
+}
+
+
+}
+
+.opening.open .envelope{
+
+animation:openEnvelope 1.2s forwards;
+
+}
+
+
+@keyframes openEnvelope{
+
+0%{
+
+transform:scale(1);
+
+}
+
+
+50%{
+
+transform:scale(1.1) rotateX(20deg);
+
+}
+
+
+100%{
+
+transform:scale(0);
+
+opacity:0;
+
+}
+
+}
+
+
+
+.reveal{
+
+opacity:0;
+
+transform:translateY(50px);
+
+transition:1s;
+
+}
+
+
+
+.reveal.show{
+
+opacity:1;
+
+transform:none;
+
+}
+
+
+.when-where {
+    padding: 80px 20px;
+    
+    text-align: center;
+}
+
+.when-where h2 {
+    font-family: "Alex Brush", cursive;
+    font-size: 75px;
+    font-weight: 400;
+    color: white;
+    margin-bottom: 80px;
+}
+
+.time-line {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.time-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 180px;
+}
+
+.time {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    color: white;
+}
+
+.label {
+    margin-top: 35px;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: var(--gold);
+    letter-spacing: 1px;
+}
+
+.line {
+    flex: 1;
+    height: 2px;
+    background: var(--gold);
+    position: relative;
+    margin: 0 25px;
+}
+
+.line span {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    background: var(--gold);
+    border-radius: 50%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+.when-where p{
+    font-size: 50px;
+}
+
+
+
+
+
+
+.music-control-btn {
+    background-color: #d89b8c;
+    color: #ffffff;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 30px;
+    font-weight: 600;
+    cursor: pointer;
+}
